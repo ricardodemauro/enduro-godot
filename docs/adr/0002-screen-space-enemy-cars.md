@@ -1,0 +1,3 @@
+# Screen-space Enemy Cars over world-space simulation
+
+Enemy Cars exist only in screen coordinates — they spawn at the top of the screen, move downward, and are freed when they exit the bottom. There are no world coordinates, no camera, and no spatial relationship between cars beyond their screen position. A world-space approach (cars at real positions, camera following player) was rejected because Enduro has no meaningful world — the road is infinite and identical. Screen-space keeps the pool small (~10 sprites), eliminates camera logic, and matches how the original hardware rendered the game.

@@ -11,8 +11,15 @@ config_version=5
 [application]
 
 config/name="Enduro-Godot"
+run/main_scene="uid://main"
 config/features=PackedStringArray("4.6", "Mobile")
 config/icon="res://icon.svg"
+config/run/main_scene="res://scenes/main.tscn"
+
+[autoload]
+
+GameManager="*res://autoload/game_manager.gd"
+AudioManager="*res://autoload/audio_manager.gd"
 
 [physics]
 

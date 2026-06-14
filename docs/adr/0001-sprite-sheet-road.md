@@ -1,0 +1,3 @@
+# Sprite-sheet strip road over pseudo-3D scanline rendering
+
+The original Enduro faked perspective via per-scanline horizontal offsets — a technique that maps naturally to a shader or custom `_draw()` loop in Godot. We chose a simpler sprite-sheet strip road instead, with a single `curve_offset` float shifting the texture horizontally each frame. This trades a small amount of visual authenticity for significantly faster implementation. The pseudo-3D approach was the more faithful option but would have required a custom shader or scanline renderer with non-trivial debug surface; the sprite-sheet approach ships faster and is easy to replace later if fidelity becomes a priority.
