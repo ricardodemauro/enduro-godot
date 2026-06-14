@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bdrdsjm2o1v7n"]
+
+[ext_resource type="Texture2D" uid="uid://bqivyympd44qu" path="res://tiles/tile_0280.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://x1ydr0ubtvi2" path="res://tiles/tile_0304.png" id="2_va213"]
+
+[node name="Car2" type="Node2D" unique_id=48889921]
+
+[node name="Top" type="Sprite2D" parent="." unique_id=2041038848]
+position = Vector2(0, -4)
+texture = ExtResource("2")
+
+[node name="Bottom" type="Sprite2D" parent="." unique_id=748155904]
+position = Vector2(0, 4)
+texture = ExtResource("2_va213")

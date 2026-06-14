@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://ccf41kx07wjnn"]
+
+[ext_resource type="Texture2D" uid="uid://b10frjgtmeaem" path="res://tiles/tile_0358.png" id="1"]
+
+[node name="Tree2" type="Node2D" unique_id=1561482293]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1673210668]
+texture = ExtResource("1")

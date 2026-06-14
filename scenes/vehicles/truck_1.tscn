@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://ba37lw0ly8kkm"]
+
+[ext_resource type="Texture2D" uid="uid://biy52tnkeppc6" path="res://tiles/tile_0282.png" id="1_o2fbl"]
+[ext_resource type="Texture2D" uid="uid://cfbqlga32yvd2" path="res://tiles/tile_0306.png" id="2_xpfh7"]
+[ext_resource type="Texture2D" uid="uid://c6xrjs8aqfneb" path="res://tiles/tile_0330.png" id="3_6yqia"]
+[ext_resource type="Texture2D" uid="uid://eumry2j7cape" path="res://tiles/tile_0354.png" id="4_t0bvt"]
+
+[node name="Truck1" type="Node2D" unique_id=54014253]
+
+[node name="Top" type="Sprite2D" parent="." unique_id=1489444079]
+position = Vector2(0, -8)
+texture = ExtResource("1_o2fbl")
+
+[node name="MiddleTop" type="Sprite2D" parent="." unique_id=1032183661]
+position = Vector2(0, -4)
+texture = ExtResource("2_xpfh7")
+
+[node name="MiddleBottom" type="Sprite2D" parent="." unique_id=48708677]
+position = Vector2(0, 4)
+texture = ExtResource("3_6yqia")
+
+[node name="Bottom" type="Sprite2D" parent="." unique_id=529976824]
+position = Vector2(0, 8)
+texture = ExtResource("4_t0bvt")

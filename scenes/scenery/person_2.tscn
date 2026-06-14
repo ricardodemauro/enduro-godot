@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://s1jswrdf80i5"]
+
+[ext_resource type="Texture2D" uid="uid://cqj3gt302sxnt" path="res://tiles/tile_0307.png" id="1_17qc6"]
+[ext_resource type="Texture2D" uid="uid://giwtpoltipvq" path="res://tiles/tile_0308.png" id="2_o7ptp"]
+[ext_resource type="Texture2D" uid="uid://8h23y5gfbfnm" path="res://tiles/tile_0309.png" id="3_uo257"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_x4ryn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_17qc6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_o7ptp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_uo257")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 8.0
+}]
+
+[node name="Person2" type="Node2D" unique_id=1282512523]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=565937776]
+sprite_frames = SubResource("SpriteFrames_x4ryn")
+animation = &"walk"
+autoplay = "walk"
