@@ -1,0 +1,16 @@
+{
+  "languages": {
+    "gdscript": {
+      "name": "godot-gdscript",
+      "command": "C:\\nvm4w\\nodejs\\node.exe",
+      "args": ["C:\\projects\\driver\\enduro-godot\\gdscript_lsp_bridge.js"],
+      "file_extensions": ["gd"],
+      "file_patterns": [],
+      "project_patterns": ["project.godot"],
+      "exclude_patterns": [".godot/**"],
+      "multi_workspace": false,
+      "initialization_options": {},
+      "request_timeout_secs": 120
+    }
+  }
+}
